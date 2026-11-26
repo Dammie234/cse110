@@ -1,0 +1,49 @@
+# W05 Final Project Proposal
+
+**1. Program Title**
+
+Student Records Management System Using Python and MySQL
+
+**2. Program Description**
+
+Many schools need an organised way to store, retrieve, search, and manage student information. Managing student records manually can make it difficult to locate information, update records, and maintain accurate data. I intend to develop a Student Records Management System using Python and a MySQL relational database. The program will allow school administrators to add new student records, retrieve all registered students, search for individual students, update student information, and delete records when necessary. The system will use SQL queries to communicate with the database and provide a simple menu through which users can perform these operations.
+
+**3. Learning Objectives**
+
+Through this project, I intend to:
+
+- Learn how to connect a Python program to a MySQL relational database.
+- Understand how to retrieve, insert, update, and delete database records using SQL.
+- Improve my ability to divide a program into reusable functions.
+- Practise handling database errors and exceptions.
+- Learn how to write automated tests using pytest.
+- Improve my understanding of relational database management.
+
+**4. Modules Used**
+
+- `mysql.connector` – To establish connections and communicate with the MySQL database.
+- `pytest` – To write and execute automated tests.
+- `unittest.mock` – To simulate database interactions when testing functions independently of the actual database.
+
+**5. Function Names**
+
+I anticipate using the following functions:
+
+- `connect_database()` – Connects the Python program to the MySQL database.
+- `add_student()` – Adds a new student record.
+- `get_all_students()` – Retrieves all student records.
+- `search_student()` – Searches for a student using their ID.
+- `update_student()` – Updates an existing student record.
+- `delete_student()` – Deletes a student record.
+- `main()` – Runs the program and displays the user menu.
+
+**6. Test Function Names**
+
+I intend to write the following test functions using pytest:
+
+- `test_validate_student_data()` – Tests whether student information is valid before it is saved.
+- `test_search_student()` – Tests whether the search function correctly retrieves the requested student record.
+
+**Expected Outcome:**
+
+At the end of this project, I expect to have developed a functional Python application that communicates with a MySQL database and demonstrates my understanding of database operations, reusable functions, and automated testing.
